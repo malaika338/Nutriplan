@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:id="@+id/layout_step_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center_horizontal"
+        android:layout_centerHorizontal="true"
+        android:gravity="center_vertical"
+        android:layout_marginTop="25dp">
+
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="1"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"/>
+
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="2"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"/>
+
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="3"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="4"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="5"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="6"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#CBD5E1"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="7"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/layout_step_indicator"
+        android:layout_marginTop="30dp"
+        android:text="What is your goal?"
+        android:textColor="#000000"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_title"
+        android:layout_marginTop="6dp"
+        android:text="This information will be used for your calories plan."
+        android:textColor="#64748B"
+        android:textSize="14sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_subtitle"
+        android:layout_above="@id/btn_continue_goal"
+        android:layout_marginTop="40dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/card_lose_weight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_workout_card_selected"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:layout_marginBottom="14dp"
+            android:gravity="center_vertical"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:id="@+id/iv_lose_icon"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginEnd="16dp"
+                android:padding="5dp"
+                android:background="@drawable/bg_icon_circle"
+                android:src="@drawable/ic_lossw"
+                android:contentDescription="Lose weight" />
+            <TextView
+                android:id="@+id/tv_lose_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lose weight"
+                android:textColor="#1E293B"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/card_gain_weight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_workout_card_normal"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:layout_marginBottom="14dp"
+            android:gravity="center_vertical"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:id="@+id/iv_gain_icon"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/bg_icon_circle"
+                android:padding="10dp"
+                android:src="@drawable/ic_gainw"
+                android:contentDescription="Gain weight" />
+
+            <TextView
+                android:id="@+id/tv_gain_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gain weight"
+                android:textColor="#1E293B"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/card_maintain_weight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_workout_card_normal"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:layout_marginBottom="14dp"
+            android:gravity="center_vertical"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:id="@+id/iv_maintain_icon"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/bg_icon_circle"
+                android:padding="10dp"
+                android:src="@drawable/ic_maintain"
+                android:contentDescription="Maintain" />
+
+            <TextView
+                android:id="@+id/tv_maintain_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Maintain"
+                android:textColor="#1E293B"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_continue_goal"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_alignParentBottom="true"
+        android:backgroundTint="#22C55E"
+        android:text="Continue"
+        android:textColor="#FFFFFF" />
+</RelativeLayout>

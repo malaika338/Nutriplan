@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#E8F5E9"> <!-- Yellow background -->
+
+    <!-- Green Header Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#4CAF50"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="10dp">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@android:drawable/ic_menu_revert"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reminders"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginStart="20dp" />
+    </LinearLayout>
+
+    <!-- White Box (centered in the remaining space) -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/reminder_box_shape"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Yahan wahi buttons aur text rahenge -->
+
+            <!-- Baqi Buttons yahan aayenge... -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="WATER REMINDER"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000000"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="10dp"
+                android:text="Set Reminder Period:"
+                android:textSize="16sp"/>
+
+            <!-- Grid of Time Buttons -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="3"
+                android:layout_marginTop="15dp"
+                android:alignmentMode="alignMargins">
+
+                <Button android:id="@+id/btn_4h" android:text="4 HOUR" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5dp"/>
+                <Button android:id="@+id/btn_2h" android:text="2 HOUR" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5dp"/>
+                <Button android:id="@+id/btn_1h" android:text="1 HOUR" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5dp"/>
+                <Button android:id="@+id/btn_30m" android:text="30 MIN" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5dp"/>
+                <Button android:id="@+id/btn_15m" android:text="15 MIN" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5dp"/>
+            </GridLayout>
+
+            <!-- Start/Stop Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="20dp">
+
+                <Button android:id="@+id/btn_stop" android:text="STOP REMINDER" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="5dp"/>
+                <Button android:id="@+id/btn_start" android:text="START REMINDER" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="5dp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:id="@+id/layout_step_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center_horizontal"
+        android:layout_centerHorizontal="true"
+        android:gravity="center_vertical"
+        android:layout_marginTop="25dp">
+
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="1"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"/>
+
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="2"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"/>
+
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="3"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="4"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#CBD5E1"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="5"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#CBD5E1"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="6"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#CBD5E1"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="7"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/layout_step_indicator"
+        android:layout_marginTop="30dp"
+        android:text="Please input your weight"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_title"
+        android:layout_marginTop="6dp"
+        android:text="This information will be used for your calories plan."
+        android:textColor="#64748B"
+        android:textSize="14sp" />
+
+    <LinearLayout
+        android:id="@+id/toggle_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_subtitle"
+        android:layout_marginTop="20dp"
+        android:background="#F1F5F9"
+        android:padding="4dp"
+        android:orientation="horizontal">
+        <TextView
+            android:id="@+id/tab_lbs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="8dp"
+            android:text="Lbs"
+            android:textColor="#64748B"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true"/>
+        <TextView
+            android:id="@+id/tab_kg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#22C55E"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="8dp"
+            android:text="Kg"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_weight_display"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/toggle_layout"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="25dp"
+        android:text="40.0 Kg"
+        android:textColor="#0F172A"
+        android:textSize="44sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/ruler_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_weight_display"
+        android:layout_marginTop="20dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="14dp"
+            android:weightSum="5">
+            <TextView android:id="@+id/scale_num1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="40" android:textColor="#94A3B8" android:textSize="14sp" android:gravity="start" />
+            <TextView android:id="@+id/scale_num2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="70" android:textColor="#94A3B8" android:textSize="14sp" android:gravity="center" />
+            <TextView android:id="@+id/scale_num3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="100" android:textColor="#94A3B8" android:textSize="14sp" android:gravity="center" />
+            <TextView android:id="@+id/scale_num4" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="130" android:textColor="#94A3B8" android:textSize="14sp" android:gravity="center" />
+            <TextView android:id="@+id/scale_num5" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="160+" android:textColor="#94A3B8" android:textSize="14sp" android:gravity="end" />
+        </LinearLayout>
+
+        <SeekBar
+            android:id="@+id/weight_seekbar"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="6dp"
+            android:max="120"
+            android:progress="20"
+            android:thumbTint="#22C55E"
+            android:progressTint="#CBD5E1" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layout_bmi_labels"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/ruler_container"
+        android:layout_marginTop="20dp"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/tv_bmi_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your BMI shows you are underweight"
+            android:textColor="#1E293B"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/tv_bmi_math_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="BMI (kg/m²)"
+            android:textColor="#475569"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/tv_bmi_source"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Source: https://en.wikipedia.org/wiki/Body_mass_index"
+            android:textColor="#3B82F6"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layout_bmi_box"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/layout_bmi_labels"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_bmi_box"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Latest weight"
+                android:textColor="#64748B"
+                android:textSize="14sp" />
+            <TextView
+                android:id="@+id/tv_last_weight_val"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:text="58.4 Kg"
+                android:textColor="#0F172A"
+                android:textStyle="bold"
+                android:textSize="14sp" />
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/tv_bmi_number"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="22.8"
+                android:textColor="#0F172A"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" Your weight is "
+                android:textColor="#64748B"
+                android:textSize="14sp" />
+            <TextView
+                android:id="@+id/tv_status_badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="#D1FAE5"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"
+                android:text="Normal weight"
+                android:textColor="#059669"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_color_bars"
+            android:layout_width="match_parent"
+            android:layout_height="12dp"
+            android:layout_marginTop="18dp"
+            android:orientation="horizontal"
+            android:weightSum="6">
+            <View android:id="@+id/bar1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_bmi_bar" android:backgroundTint="#A855F7" android:layout_marginEnd="4dp" android:alpha="0.3"/>
+            <View android:id="@+id/bar2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_bmi_bar" android:backgroundTint="#3B82F6" android:layout_marginEnd="4dp" android:alpha="0.3"/>
+            <View android:id="@+id/bar3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_bmi_bar" android:backgroundTint="#22C55E" android:layout_marginEnd="4dp" android:alpha="1.0"/>
+            <View android:id="@+id/bar4" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_bmi_bar" android:backgroundTint="#EAB308" android:layout_marginEnd="4dp" android:alpha="0.3"/>
+            <View android:id="@+id/bar5" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_bmi_bar" android:backgroundTint="#F97316" android:layout_marginEnd="4dp" android:alpha="0.3"/>
+            <View android:id="@+id/bar6" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_bmi_bar" android:backgroundTint="#EF4444" android:alpha="0.3"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal"
+            android:weightSum="5">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="&lt;17.0" android:textColor="#94A3B8" android:textSize="11sp" android:gravity="start"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="18.5" android:textColor="#94A3B8" android:textSize="11sp" android:gravity="center"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="25" android:textColor="#94A3B8" android:textSize="11sp" android:gravity="center"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="30" android:textColor="#94A3B8" android:textSize="11sp" android:gravity="center"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="40" android:textColor="#94A3B8" android:textSize="11sp" android:gravity="end"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_continue_weight"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_alignParentBottom="true"
+        android:backgroundTint="#22C55E"
+        android:text="Continue planning your personal goals"
+        android:textColor="#FFFFFF" />
+</RelativeLayout>

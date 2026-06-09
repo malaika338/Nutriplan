@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".GenderSelectActivity">
+
+    <!-- Top Page Numbers Indicator -->
+    <LinearLayout
+
+
+        android:id="@+id/layout_step_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_centerHorizontal="true"
+        android:gravity="center_vertical"
+        android:layout_marginTop="25dp">
+
+        <!-- Page 1 (Ab yeh passed ho chuka hai, green rakh sakte hain) -->
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="1"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"/>
+
+        <!-- Page 2 (Current Active Page) -->
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="2"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#CBD5E1"
+            android:layout_marginHorizontal="4dp"/>
+
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="3"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#CBD5E1"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="4"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#CBD5E1"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="5"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#CBD5E1"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="6"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#CBD5E1"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="7"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Content Layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/layout_step_indicator"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:layout_marginTop="30dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Please select your biological sex"
+            android:textColor="#0F172A"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="start"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This information will be used for your calories plan."
+            android:textColor="#64748B"
+            android:textSize="14sp"
+            android:gravity="start"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="40dp"/>
+
+        <!-- Female Selection Option -->
+        <TextView
+            android:id="@+id/btn_female"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="Female"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="20dp"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- Male Selection Option -->
+        <TextView
+            android:id="@+id/btn_male"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="Male"
+            android:textColor="#0F172A"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="20dp"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+    </LinearLayout>
+
+    <!-- Bottom Button -->
+    <Button
+        android:id="@+id/btn_continue_gender"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginBottom="25dp"
+        android:text="Continue"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#22C55E"/>
+
+</RelativeLayout>

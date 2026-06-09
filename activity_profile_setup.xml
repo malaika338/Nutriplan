@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".ProfileSetupActivity">
+
+    <LinearLayout
+        android:id="@+id/layout_step_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_centerHorizontal="true"
+        android:gravity="center_vertical"
+        android:layout_marginTop="25dp">
+
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="1"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#CBD5E1"
+            android:layout_marginHorizontal="4dp"/>
+
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="2"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#CBD5E1"
+            android:layout_marginHorizontal="4dp"/>
+
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="3"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#CBD5E1"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="4"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#CBD5E1"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="5"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#CBD5E1"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="6"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#CBD5E1"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_inactive"
+            android:text="7"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/layout_step_indicator"
+        android:layout_above="@+id/btn_continue"
+        android:layout_marginTop="20dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Input your profile"
+                android:textColor="#0F172A"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:gravity="start"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="This information will be used for your calories plan."
+                android:textColor="#64748B"
+                android:textSize="14sp"
+                android:gravity="start"
+                android:layout_marginTop="4dp"/>
+
+            <FrameLayout
+                android:id="@+id/frame_profile_container"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="20dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:id="@+id/img_profile_avatar"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/profile_avator"
+                    android:scaleType="fitCenter" />
+
+                <ImageView
+                    android:id="@+id/img_edit_icon"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_gravity="bottom|end"
+                    android:src="@drawable/outline_box_edit_24"
+                    android:scaleType="fitCenter" />
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your Full Name"
+                android:textColor="#1E293B"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="25dp"/>
+
+            <EditText
+                android:id="@+id/et_full_name"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@android:drawable/editbox_background_normal"
+                android:hint="Enter your name"
+                android:paddingHorizontal="12dp"
+                android:inputType="textPersonName"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="When were you born?"
+                android:textColor="#1E293B"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="25dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp"
+                android:weightSum="2">
+
+                <Spinner
+                    android:id="@+id/spinner_month"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:background="@android:drawable/btn_default"
+                    android:layout_marginEnd="8dp"/>
+
+                <Spinner
+                    android:id="@+id/spinner_year"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:background="@android:drawable/btn_default"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btn_continue"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginBottom="25dp"
+        android:text="Continue"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#22C55E"/>
+
+</RelativeLayout>

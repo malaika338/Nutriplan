@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:id="@+id/layout_step_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center_horizontal"
+        android:layout_centerHorizontal="true"
+        android:gravity="center_vertical"
+        android:layout_marginTop="25dp">
+
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="1"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"/>
+
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="2"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"/>
+
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="3"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="4"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="5"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="6"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+        <View
+            android:layout_width="15dp"
+            android:layout_height="2dp"
+            android:background="#22C55E"
+            android:layout_marginHorizontal="4dp"/>
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_page_indicator_active"
+            android:text="7"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_loading_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/layout_step_indicator"
+        android:layout_marginTop="35dp"
+        android:gravity="center"
+        android:text="We are preparing a plan\ntailored for you."
+        android:textColor="#1E293B"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/layout_records_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_loading_title"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:orientation="vertical">
+
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="16dp">
+            <ImageView android:id="@+id/iv_icon_gender" android:layout_width="22dp" android:layout_height="22dp" android:src="@android:drawable/ic_menu_myplaces" />
+            <TextView android:id="@+id/tv_record_gender" android:layout_width="160dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="Sexual: Loading..." android:textColor="#475569" android:textSize="15sp" android:textStyle="bold" />
+            <ImageView android:id="@+id/iv_status_gender" android:layout_width="18dp" android:layout_height="18dp" android:src="@android:drawable/checkbox_on_background" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="16dp">
+            <ImageView android:id="@+id/iv_icon_age" android:layout_width="22dp" android:layout_height="22dp" android:src="@android:drawable/ic_menu_day" />
+            <TextView android:id="@+id/tv_record_age" android:layout_width="160dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="Age: Loading..." android:textColor="#475569" android:textSize="15sp" android:textStyle="bold" />
+            <ImageView android:id="@+id/iv_status_age" android:layout_width="18dp" android:layout_height="18dp" android:src="@android:drawable/ic_delete" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="16dp">
+            <ImageView android:id="@+id/iv_icon_height" android:layout_width="22dp" android:layout_height="22dp" android:src="@android:drawable/ic_menu_sort_by_size" />
+            <TextView android:id="@+id/tv_record_height" android:layout_width="160dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="Height: Loading..." android:textColor="#475569" android:textSize="15sp" android:textStyle="bold" />
+            <ImageView android:id="@+id/iv_status_height" android:layout_width="18dp" android:layout_height="18dp" android:src="@android:drawable/checkbox_on_background" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="16dp">
+            <ImageView android:id="@+id/iv_icon_weight" android:layout_width="22dp" android:layout_height="22dp" android:src="@android:drawable/ic_menu_manage" />
+            <TextView android:id="@+id/tv_record_weight" android:layout_width="160dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="Weight: Loading..." android:textColor="#475569" android:textSize="15sp" android:textStyle="bold" />
+            <ImageView android:id="@+id/iv_status_weight" android:layout_width="18dp" android:layout_height="18dp" android:src="@android:drawable/checkbox_on_background" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="16dp">
+            <ImageView android:id="@+id/iv_icon_goal" android:layout_width="22dp" android:layout_height="22dp" android:src="@android:drawable/ic_menu_compass" />
+            <TextView android:id="@+id/tv_record_goal" android:layout_width="160dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="Goal: Loading..." android:textColor="#475569" android:textSize="15sp" android:textStyle="bold" />
+            <ImageView android:id="@+id/iv_status_goal" android:layout_width="18dp" android:layout_height="18dp" android:src="@android:drawable/checkbox_on_background" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="60dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_progress_percentage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0%"
+            android:textColor="#475569"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp" />
+
+        <ProgressBar
+            android:id="@+id/progress_bar_horizontal"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="240dp"
+            android:layout_height="6dp"
+            android:max="100"
+            android:progress="0"
+            android:progressDrawable="@drawable/custom_progress_track" />
+    </LinearLayout>
+</RelativeLayout>
